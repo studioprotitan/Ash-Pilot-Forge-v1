@@ -1,0 +1,12 @@
+{
+  "name": "Sparc3D Ash Pilot Forge",
+  "description": "Interactive 3D shape modeling, sparse construction, and VAE generation suite for futuristic Ash Pilots.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
